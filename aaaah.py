@@ -1,0 +1,1 @@
+print('kari kata kiyanna epa ponnaya')
